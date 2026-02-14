@@ -4,7 +4,7 @@
 
 const CONFIG = {
     
-    valentineName: "Shristi",
+    valentineName: "ILMA",
 
     pageTitle: "Will You Be My Valentine? 💝",
 
